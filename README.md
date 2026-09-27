@@ -26,6 +26,9 @@ Explore the interactive website here:
 - 💻 C++ implementations
   - STL / Built-in approach
   - From-scratch approach
+- ♨️ Java implementations
+  - Built-in approach
+  - From-scratch approach
 - 🔍 Searchable interface
 
 ---
