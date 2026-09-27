@@ -66,6 +66,7 @@ Explore the interactive website here:
 |----------|-------|
 | Python | Built-in + From Scratch |
 | C++ | STL + From Scratch |
+| Java | Bulit-in + From Scratch |
 
 ---
 
