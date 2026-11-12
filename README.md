@@ -1,6 +1,6 @@
 # 📘 DSA Patterns and Techniques — The Complete Guide
 
-A complete collection of **Data Structures & Algorithms (DSA)** problem-solving techniques with **theory, time & space complexity, and implementations in both Python and C++**.
+A complete collection of **Data Structures & Algorithms (DSA)** problem-solving techniques with **theory, time & space complexity, and implementations in Python, C++, Java, and C**.
 
 > Designed for coding interviews, competitive programming, and university DSA preparation.
 
@@ -27,6 +27,9 @@ Explore the interactive website here:
   - STL / Built-in approach
   - From-scratch approach
 - ♨️ Java implementations
+  - Built-in approach
+  - From-scratch approach
+- ©️ C implementations
   - Built-in approach
   - From-scratch approach
 - 🔍 Searchable interface
@@ -70,6 +73,7 @@ Explore the interactive website here:
 | Python | Built-in + From Scratch |
 | C++ | STL + From Scratch |
 | Java | Bulit-in + From Scratch |
+| C | Bulit-in + From Scratch |
 
 ---
 
